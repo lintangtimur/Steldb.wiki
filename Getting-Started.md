@@ -59,3 +59,14 @@ $data = $db->selectAll('contohTable')->first();
 ```php
 $data = $db->selectAll('contohTable')->latest();
 ```
+
+- Custom Query menggunakan RAW function
+syntax untuk  ```RAW($query, array $parameter)```, jika pada table siswa ada kolom id,nama,nim maka di parameter tersebut
+
+```php
+$data = $db->RAW("select * from siswa where id >= ?", [
+  "nama" => "lintang",
+  "nim" => "1599"
+]);
+```
+jika kolom terdapat autoincrement maka tidak diberikan kedalam parameter seperti diatas, dan jika ada kolom tanggal di table, maka di skip saja
