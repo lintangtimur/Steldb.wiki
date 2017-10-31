@@ -1,4 +1,5 @@
-##Ini adalah fungsi bantuan untuk mendebug/dump variable
+## Helper function 
+berguna untuk mendebug variable, helper ini sangat bermanfaat untuk project skala besar maupun kecil. Dan hasil yang dihasilkan merepresentasikan data tersebut
 
 ### dd($var)
 ```php
