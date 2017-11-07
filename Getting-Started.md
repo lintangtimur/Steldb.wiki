@@ -41,13 +41,6 @@ $db = new DB;
 
 ```$db->selectAll('contohTable')->get();```
 
-- Mengambil berapa banyak baris yang masuk
-
-```php
-$data = $db->selectAll('contohTable')->get();
-$data['rowCount'];
-```
-
 - Mengambil hanya data pertama
 
 ```php
